@@ -6,6 +6,6 @@ files:
 hooks:
   BeforeInstall:
     - location: scripts/dep.sh
-      timeout: 200
+      timeout: 240
       runas: root
 
