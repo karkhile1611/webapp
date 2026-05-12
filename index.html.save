@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Static Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1 class="logo">WebNova</h1>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <button class="nav-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h2>Create Modern Websites Easily</h2>
+
+            <p>
+                Build attractive and responsive static web applications
+                using simple HTML and CSS with beautiful modern UI.
+            </p>
+
+            <div class="buttons">
+                <button class="primary-btn">Get Started</button>
+                <button class="secondary-btn">Explore</button>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="card">
+                <h3>Website Status</h3>
+                <p>Your website is live and running successfully.</p>
+
+                <div class="status">
+                    <span class="dot"></span>
+                    Active
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <div class="feature-box">
+            <h3>Fast</h3>
+            <p>Optimized performance for smooth experience.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Responsive</h3>
+            <p>Works perfectly on mobile, tablet and desktop.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Modern UI</h3>
+            <p>Beautiful design with clean layout and colors.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 WebNova | Designed with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+

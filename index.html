@@ -1,78 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Simple Static Web App</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Static Website</title>
 
-    body {
-      background: #f4f6f9;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
+    <link rel="stylesheet" href="style.css">
 
-    .container {
-      background: white;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-      text-align: center;
-      width: 320px;
-    }
-
-    h1 {
-      color: #333;
-      margin-bottom: 15px;
-    }
-
-    p {
-      color: #666;
-      margin-bottom: 20px;
-    }
-
-    button {
-      background: #2563eb;
-      color: white;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 16px;
-      transition: 0.3s;
-    }
-
-    button:hover {
-      background: #1d4ed8;
-    }
-
-    #message {
-      margin-top: 20px;
-      font-weight: bold;
-      color: #16a34a;
-    }
-  </style>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="container">
-    <h1>Welcome</h1>
-    <p>This is a simple static web application.</p>
-    <button onclick="showMessage()">Click Me</button>
-    <div id="message"></div>
-  </div>
 
-  <script>
-    function showMessage() {
-      document.getElementById('message').innerText = 'Button clicked successfully!';
-    }
-  </script>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1 class="logo">WebNova</h1>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <button class="nav-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h2>Create Modern Websites Easily</h2>
+
+            <p>
+                Build attractive and responsive static web applications
+                using simple HTML and CSS with beautiful modern UI.
+            </p>
+
+            <div class="buttons">
+                <button class="primary-btn">Get Started</button>
+                <button class="secondary-btn">Explore</button>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="card">
+                <h3>Website Status</h3>
+                <p>Your website is live and running successfully.</p>
+
+                <div class="status">
+                    <span class="dot"></span>
+                    Active
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <div class="feature-box">
+            <h3>Fast</h3>
+            <p>Optimized performance for smooth experience.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Responsive</h3>
+            <p>Works perfectly on mobile, tablet and desktop.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Modern UI</h3>
+            <p>Beautiful design with clean layout and colors.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 WebNova | Designed with HTML & CSS</p>
+    </footer>
+
 </body>
 </html>
